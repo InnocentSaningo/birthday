@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes"
+    />
+    <title>happy week Joy · BIG 20</title>
+    <!-- one font, clean and readable on small screens -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Quicksand", sans-serif;
+        background: #fdedd7; /* warm base */
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px;
+        /* soft confetti dots (very light) */
+        background-image:
+          radial-gradient(#ffc4b4 1.2px, transparent 1.2px),
+          radial-gradient(#ffe0a8 1px, transparent 1px);
+        background-size:
+          40px 40px,
+          80px 80px;
+        background-position:
+          0 0,
+          25px 25px;
+      }
+
+      /* main card – fits any phone edge to edge with air */
+      .birthday-card {
+        max-width: 420px; /* perfect for phones, still nice on small */
+        width: 100%;
+        background: rgba(255, 250, 240, 0.92);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border-radius: 48px 48px 40px 40px;
+        padding: 2rem 1.5rem 2.5rem 1.5rem;
+        box-shadow:
+          0 20px 35px rgba(241, 124, 104, 0.25),
+          0 1px 5px rgba(255, 255, 255, 0.7) inset,
+          0 0 0 4px #ffc8b0 inset;
+        border: 2px solid #ffe1c6;
+        text-align: center;
+      }
+
+      /* week flag – compact but punchy */
+      .week-flag {
+        background: #f9735c;
+        color: white;
+        font-weight: 800;
+        font-size: 1.3rem;
+        letter-spacing: 2px;
+        padding: 0.6rem 1.2rem;
+        border-radius: 60px;
+        display: inline-block;
+        margin-bottom: 1.4rem;
+        box-shadow:
+          0 6px 0 #b14533,
+          0 8px 16px #ffb397;
+        text-transform: uppercase;
+        transform: rotate(-1deg);
+        word-break: keep-all;
+        white-space: nowrap;
+      }
+      /* for very narrow screens (like iPhone SE) */
+      @media (max-width: 350px) {
+        .week-flag {
+          font-size: 1rem;
+          padding: 0.5rem 0.8rem;
+          white-space: normal;
+        }
+      }
+
+      /* JOY name big & bold */
+      .joy-giant {
+        font-size: 5.2rem;
+        font-weight: 800;
+        background: linear-gradient(145deg, #f85f46, #ff8f7a);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        line-height: 1;
+        margin-bottom: 0.3rem;
+        text-shadow:
+          3px 3px 0 #ffdec2,
+          5px 5px 0 rgba(255, 150, 130, 0.4);
+        filter: drop-shadow(0 8px 10px #ffc4ad);
+      }
+
+      /* big twenty with heart sparkle */
+      .big-twenty-block {
+        font-size: 5.5rem;
+        font-weight: 800;
+        color: #e3492e;
+        background: #fff6e9;
+        padding: 0.2rem 0.8rem;
+        border-radius: 100px;
+        display: inline-block;
+        margin: 0.2rem auto 0.4rem;
+        line-height: 1.2;
+        border: 3px solid #ffc8b0;
+        box-shadow:
+          0 10px 0 #c24f38,
+          0 15px 20px #fecab0;
+      }
+      .big-twenty-block span {
+        font-size: 3rem;
+        margin: 0 0.2rem;
+      }
+
+      /* love banner – super clear */
+      .love-banner {
+        font-size: 2.2rem;
+        font-weight: 700;
+        color: #b33d2c;
+        background: #fffef8;
+        padding: 1rem 1.5rem;
+        border-radius: 60px;
+        margin: 1.8rem 0 1.2rem 0;
+        border: 4px dashed #ff957e;
+        box-shadow: 0 15px 15px #ffe3cf;
+        word-break: break-word;
+      }
+      .love-banner i {
+        font-style: normal;
+        color: #e8412b;
+        font-size: 2.6rem;
+        display: inline-block;
+        vertical-align: middle;
+      }
+
+      /* heart row + balloons */
+      .icon-row {
+        font-size: 2.3rem;
+        letter-spacing: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 0;
+        margin: 1rem 0 1.8rem 0;
+        color: #f45e4c;
+        filter: drop-shadow(0 6px 8px #fec);
+      }
+
+      .balloon-line {
+        font-size: 2.8rem;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin: 0.5rem 0 1rem;
+      }
+
+      /* footer note */
+      .footer-note {
+        background: #ffdcc9;
+        border-radius: 40px;
+        padding: 1.2rem 1rem;
+        font-weight: 600;
+        font-size: 1.4rem;
+        color: #6d3326;
+        border: 2px solid #ffad90;
+        margin-top: 1.8rem;
+        line-height: 1.4;
+      }
+
+      /* smaller text for extra warmth */
+      .extra-love {
+        font-size: 1.3rem;
+        color: #bf5842;
+        margin: 1.3rem 0 0.2rem;
+        font-weight: 600;
+      }
+
+      /* everything is bounce-free but you get a little lift on icon */
+      .balloon-line span {
+        display: inline-block;
+        animation: bob 2.5s infinite ease-in-out;
+      }
+      .balloon-line span:nth-child(2) {
+        animation-delay: 0.2s;
+      }
+      .balloon-line span:nth-child(3) {
+        animation-delay: 0.5s;
+      }
+      @keyframes bob {
+        0% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-7px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      /* no horizontal scroll */
+      body {
+        overflow-x: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="birthday-card">
+      <!-- week indicator (very clear) -->
+      <div class="week-flag">🎈 HAPPY BIRTHDAY WEEK 🎈</div>
+
+      <!-- JOY large & in charge -->
+      <div class="joy-giant">JOY</div>
+
+      <!-- BIG 20 with emoji context -->
+      <div class="big-twenty-block"><span>🎂</span> BIG 20 <span>🎊</span></div>
+
+      <!-- i love you so much (big and warm) -->
+      <div class="love-banner"><i>❤️</i> I LOVE YOU SO MUCH <i>❤️</i></div>
+
+      <!-- floating hearts & sparkle (extra love) -->
+      <div class="icon-row">💖 💗 💓 💕 💘</div>
+
+      <!-- balloons floating softly -->
+      <div class="balloon-line">
+        <span>🎈</span> <span>🎈</span> <span>🎈</span> <span>🎈</span>
+      </div>
+
+      <!-- personal note with name and week -->
+      <div class="footer-note">
+        ✨ happy birthday week, Joy!<br />
+        twenty never looked so beautiful ✨
+      </div>
+
+      <!-- tiny whisper "i love you" repeated, for phone glance -->
+      <div class="extra-love">♡ i love you ♡ i love you ♡</div>
+
+      <!-- hidden confirm that all words are present (just for SEO / love) -->
+      <div style="display: none">
+        happy birthday week joy i love you so much big 20
+      </div>
+    </div>
+
+    <!-- optional micro interaction: just a tiny sparkle when touched? makes phone feel special -->
+    <script>
+      // super light: if user taps anywhere on card, little heart pulse (just for joy)
+      const card = document.querySelector(".birthday-card");
+      card.addEventListener("click", function (e) {
+        // create a tiny floating heart at tap (if on touch device, harmless)
+        const heart = document.createElement("span");
+        heart.innerText = "❤️";
+        heart.style.position = "absolute";
+        heart.style.left = e.clientX - 20 + "px";
+        heart.style.top = e.clientY - 20 + "px";
+        heart.style.fontSize = "2rem";
+        heart.style.pointerEvents = "none";
+        heart.style.zIndex = "999";
+        heart.style.opacity = "0.8";
+        heart.style.transition = "all 0.8s ease";
+        heart.style.transform = "scale(0.5)";
+        document.body.appendChild(heart);
+
+        // animate and remove
+        setTimeout(() => {
+          heart.style.transform = "scale(2.5) translateY(-40px)";
+          heart.style.opacity = "0";
+        }, 10);
+        setTimeout(() => {
+          if (heart.parentNode) heart.parentNode.removeChild(heart);
+        }, 500);
+      });
+    </script>
+  </body>
+</html>
